@@ -1,3 +1,4 @@
-<?php 
+<?php
+declare(strict_types=1);
 
-echo "Hello, World!";
+// Minimal class used by the test suite
