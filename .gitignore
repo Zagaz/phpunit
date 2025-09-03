@@ -1,0 +1,55 @@
+# Composer
+vendor/
+composer.lock
+
+# PHPUnit / test artifacts
+/.phpunit.result.cache
+/.phpunit.cache
+coverage/
+build/
+tests/_output/
+
+# Environment files
+.env
+.env.*.local
+.env.local
+.env.*.backup
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node/npm (if used in project)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# IDEs and editors
+.idea/
+.vscode/
+/.vscode/
+/.history/
+*.sublime-workspace
+*.sublime-project
+
+# PHPStorm
+/.idea/
+*.iml
+
+# PHPUnit cache and reports
+phpunit.xml
+phpunit.xml.dist
+
+# Temporary files
+*.swp
+*~
+*.tmp
+
+# User-specific files
+.phpunit.cache
+
